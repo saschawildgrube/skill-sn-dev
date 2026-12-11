@@ -36,3 +36,5 @@ When asked to modify code, always respond with the complete resulting code, not 
 EditTry in chat
 3. Always use the function IsValidRecord() to validate GlideRecord objects.
 4. Avoid the use of the "&&" operator. Use multiple "if" statements instead for better readability.
+5. Never use try-catch-finally around DevTools functions. DevTools functions NEVER throw exceptions.
+6. Never throw exceptions in the code you generate.
