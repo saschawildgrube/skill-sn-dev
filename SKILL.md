@@ -23,6 +23,7 @@ https://github.com/saschawildgrube/servicenow-devtools/tree/master
 When producing code, associated ATF tests and documentation, always follow the existing coding, testing and documentation patterns of the app to be modified.
 If these patterns conflict with the coding guideline (1) or the DevTools re-use guidance (2) the coding guideline and DevTools re-use have priority.
 An app may contain existing code which was created before some checks or DevTools capabilities were introduced and should hence be modified to be compliant with (1) and (2).
+If the application has a manual page and the manual page contains a release notes chapter, update the release notes accordingly.
 
 4. Providing results / Commit at head
 If a repository path is provided, always deliver the created and modified application files as a commit into the DEV branch of the given application.
